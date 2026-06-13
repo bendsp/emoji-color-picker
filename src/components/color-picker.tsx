@@ -265,29 +265,21 @@ export const ColorPicker = () => {
 
         {/* Credit footer */}
         <div className="border-t border-border items-center flex justify-between items-center pt-2">
-          {/* <a
-            href="https://x.com/bendrsio"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-xs hover:text-foreground transition-colors underline"
-          >
-            Follow @bendrsio on X
-          </a> */}
           <a
-            href="https://twitter.com/bendrsio?ref_src=twsrc%5Etfw"
+            href="https://twitter.com/bendesprets?ref_src=twsrc%5Etfw"
             className="twitter-follow-button"
             data-show-count="true"
           >
-            Follow @bendrsio
+            Follow @bendesprets
           </a>
           <script async src="https://platform.twitter.com/widgets.js"></script>
           <GitHubButton
-            href="https://github.com/bendrsio/emoji-color-picker"
+            href="https://github.com/bendsp/emoji-color-picker"
             data-color-scheme="no-preference: light; light: light; dark: dark;"
             data-icon="octicon-star"
             data-size="large"
             data-show-count="true"
-            aria-label="Star bendrsio/emoji-color-picker on GitHub"
+            aria-label="Star bendsp/emoji-color-picker on GitHub"
           >
             Star
           </GitHubButton>
